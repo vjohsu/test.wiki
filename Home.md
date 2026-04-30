@@ -1,7 +1,7 @@
 # Archive Name 
 [Subscribe to the Substack](www.substack.com)
 
-Here’s some stuff we saved from the Worst TimelineTM
+Here’s some stuff we saved from the Worst TimelineTM. All these links go nowhere interesting right now.
 
 ## Key docs
 
